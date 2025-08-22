@@ -1,0 +1,11 @@
+# 核心依赖包
+numpy>=1.21.0
+matplotlib>=3.5.0
+Pillow>=8.3.0
+opencv-python>=4.5.0
+scipy>=1.7.0
+scikit-image>=0.19.0
+pandas>=1.3.0
+
+# 可选依赖包（用于量子电路可视化）
+# qiskit>=0.44.0  # 如果遇到Aer导入问题，可以不安装qiskit 
